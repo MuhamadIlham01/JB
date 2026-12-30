@@ -6,8 +6,6 @@ A simple PHP-based web application for a buying and selling system with user man
 
 This repository contains a PHP-based e-commerce/buying-and-selling web application using a MySQL database. The application has two main user roles: **Admin** and **User**, with features for managing products, purchases, and transactions.
 
-> **Note:** Based on the file structure, this application was developed for a project/assignment (evident from the SQL file name `project_sokis (1).sql`).
-
 ## Features
 
 ### For Users
